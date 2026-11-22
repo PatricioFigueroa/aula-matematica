@@ -1,0 +1,10 @@
+chromadb==1.5.9
+fastapi==0.136.3
+groq==1.2.0
+langchain-core==1.4.0
+langgraph==1.2.4
+numpy==2.4.6
+onnxruntime==1.26.0
+python-dotenv==1.2.2
+tokenizers==0.22.2
+uvicorn==0.48.0

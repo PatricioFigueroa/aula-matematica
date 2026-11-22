@@ -1,0 +1,380 @@
+{
+  "activities": [
+    {
+      "id": "im7-u2-l4-a4",
+      "title": "Retomemos la actividad \"Masa de pan\"",
+      "lesson": 4,
+      "oa": "MA07 OA 08",
+      "representation": "tablas",
+      "alignment": "La actividad relaciona dos cantidades directamente proporcionales mediante una tabla y una ecuación, y pide resolver un problema contextualizado.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "En una pastelería usan 8 cucharadas de miel por cada 10 tazas de harina para hacer masa de pan. Algunos días se hacen tandas más grandes y otros días tandas más pequeñas, pero siempre con la misma razón de miel a harina."
+        },
+        {
+          "type": "text",
+          "text": "1. Completa la tabla.\n2. Si f es el número de tazas de harina que se necesitan para h cucharadas de miel, escribe una ecuación que relacione f y h.\n3. ¿Cuánta harina se necesita para 15 cucharadas de miel? Explica o muestra tu razonamiento."
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "miel (cucharadas)",
+            "harina (tazas)"
+          ],
+          "rows": [
+            [
+              "1",
+              ""
+            ],
+            [
+              "8",
+              "10"
+            ],
+            [
+              "16",
+              ""
+            ],
+            [
+              "20",
+              ""
+            ],
+            [
+              "h",
+              ""
+            ]
+          ]
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/4/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    },
+    {
+      "id": "im7-u2-l5-a2",
+      "title": "Metros y centímetros",
+      "lesson": 5,
+      "oa": "MA07 OA 08",
+      "representation": "tablas",
+      "alignment": "Las tablas y ecuaciones representan una relación directamente proporcional y permiten comparar sus constantes.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hay 100 centímetros (cm) en cada metro (m)."
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "longitud (m)",
+            "longitud (cm)"
+          ],
+          "rows": [
+            [
+              "1",
+              "100"
+            ],
+            [
+              "0.94",
+              ""
+            ],
+            [
+              "1.67",
+              ""
+            ],
+            [
+              "57.24",
+              ""
+            ],
+            [
+              "x",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "longitud (cm)",
+            "longitud (m)"
+          ],
+          "rows": [
+            [
+              "100",
+              "1"
+            ],
+            [
+              "250",
+              ""
+            ],
+            [
+              "78.2",
+              ""
+            ],
+            [
+              "123.9",
+              ""
+            ],
+            [
+              "y",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. Completa cada tabla.\n2. Encuentra la constante de proporcionalidad de cada tabla.\n3. ¿Cuál es la relación entre estas constantes de proporcionalidad?\n4. Escribe una ecuación para la relación proporcional de cada tabla en la que x represente una longitud medida en metros y y la misma longitud medida en centímetros.\n\n¿Estás listo para más?\n1. ¿Cuántos centímetros cúbicos hay en un metro cúbico?\n2. ¿Cómo se convierte de centímetros cúbicos a metros cúbicos?\n3. ¿Cómo se convierte en el otro sentido?"
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/5/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    },
+    {
+      "id": "im7-u2-l6-a2",
+      "title": "Venta de boletos para un concierto",
+      "lesson": 6,
+      "oa": "MA07 OA 08",
+      "representation": "ecuaciones",
+      "alignment": "Se resuelve un problema de la vida diaria con una relación directamente proporcional entre boletos e ingresos.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Un artista espera vender 5,000 boletos para un concierto y quiere ganar un total de $311,000 por las ventas de estos boletos.\n1. Suponiendo que todos los boletos tienen el mismo precio, ¿cuál es el precio de un boleto?\n2. ¿Cuánto ganará si vende 7,000 boletos?\n3. ¿Cuánto ganará si vende 10,000 boletos?, ¿50,000?, ¿120,000?, ¿un millón?, ¿x boletos?\n4. Si gana $379,420, ¿cuántos boletos habrá vendido?\n5. ¿Cuántos boletos tendrá que vender para ganar $5,000,000?"
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/6/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    },
+    {
+      "id": "im7-u2-l7-a2",
+      "title": "Visita al parque estatal",
+      "lesson": 7,
+      "oa": "MA07 OA 08",
+      "representation": "tablas",
+      "alignment": "La tabla y las preguntas permiten reconocer que una relación con un costo fijo no es directamente proporcional.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "La entrada a un parque estatal cuesta $6 por cada vehículo, más $2 por cada persona en el vehículo."
+        },
+        {
+          "type": "text",
+          "text": "1. ¿Cuánto costaría la entrada de un automóvil con 2 personas?, ¿4 personas?, ¿10 personas? Anota tus respuestas en la tabla."
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "número de personas en el vehículo",
+            "costo total de la entrada en dólares"
+          ],
+          "rows": [
+            [
+              "2",
+              ""
+            ],
+            [
+              "4",
+              ""
+            ],
+            [
+              "10",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Para cada fila en la tabla, si cada persona en el vehículo paga lo mismo por cada entrada, ¿cuánto pagará cada persona?\n3. ¿Cómo encontrarías el costo de la entrada de un bus con 50 personas?\n4. ¿La relación entre el número de personas y el costo total de la entrada es una relación proporcional? Explica cómo lo sabes.\n\n¿Estás listo para más?\n¿Qué ecuación podrías usar para encontrar el costo total de la entrada de un vehículo con cualquier número de personas?"
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/7/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    },
+    {
+      "id": "im7-u2-l7-a3",
+      "title": "Vueltas a la pista",
+      "lesson": 7,
+      "oa": "MA07 OA 08",
+      "representation": "tablas",
+      "alignment": "La comparación de tablas permite identificar una relación directamente proporcional y representarla mediante una ecuación.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Han y Clare estaban corriendo en la pista. El entrenador registró sus tiempos al final de las vueltas 2, 4, 6 y 8."
+        },
+        {
+          "type": "table",
+          "caption": "Entrenamiento de Han:",
+          "headers": [
+            "distancia (vueltas)",
+            "tiempo (minutos)",
+            "minutos por cada vuelta"
+          ],
+          "rows": [
+            [
+              "2",
+              "4",
+              ""
+            ],
+            [
+              "4",
+              "9",
+              ""
+            ],
+            [
+              "6",
+              "15",
+              ""
+            ],
+            [
+              "8",
+              "23",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Entrenamiento de Clare:",
+          "headers": [
+            "distancia (vueltas)",
+            "tiempo (minutos)",
+            "minutos por cada vuelta"
+          ],
+          "rows": [
+            [
+              "2",
+              "5",
+              ""
+            ],
+            [
+              "4",
+              "10",
+              ""
+            ],
+            [
+              "6",
+              "15",
+              ""
+            ],
+            [
+              "8",
+              "20",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. ¿Han está corriendo a un ritmo constante?, ¿y Clare? ¿Cómo lo sabes?\n2. Escribe una ecuación para la relación entre la distancia y el tiempo de quien esté corriendo a un ritmo constante."
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/7/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    },
+    {
+      "id": "im7-u2-l8-a2",
+      "title": "Más conversiones",
+      "lesson": 8,
+      "oa": "MA07 OA 08",
+      "representation": "ecuaciones",
+      "alignment": "La actividad contrasta una conversión directamente proporcional con otra que no lo es, a partir de ecuaciones y tablas.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "El otro día trabajaste en la conversión de metros, centímetros y milímetros. Estas son otras conversiones de unidades."
+        },
+        {
+          "type": "text",
+          "text": "1. Usa la ecuación F = 9/5 C + 32, donde F representa grados Fahrenheit y C representa grados Celsius, para completar la tabla."
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "temperatura (°C)",
+            "temperatura (°F)"
+          ],
+          "rows": [
+            [
+              "20",
+              ""
+            ],
+            [
+              "4",
+              ""
+            ],
+            [
+              "175",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Usa la ecuación c = 2.54n, donde c representa la longitud en centímetros y n representa la longitud en pulgadas, para completar la tabla."
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "longitud (in)",
+            "longitud (cm)"
+          ],
+          "rows": [
+            [
+              "10",
+              ""
+            ],
+            [
+              "8",
+              ""
+            ],
+            [
+              "3½",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. ¿Estas son relaciones proporcionales? Explica por qué sí o por qué no."
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/8/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    },
+    {
+      "id": "im7-u2-l9-a3",
+      "title": "Revisión de comentarios",
+      "lesson": 9,
+      "oa": "MA07 OA 08",
+      "representation": "ecuaciones",
+      "alignment": "La comparación de tasas constantes emplea relaciones proporcionales en un problema contextualizado.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Una compañía está contratando gente para que lea todos los comentarios que se hacen en su página web y asegurar que sean apropiados. Cuatro personas se postularon para el trabajo y se les dio un día para mostrar qué tan rápido podían revisar los comentarios.\n• La persona 1 trabajó 210 minutos y revisó un total de 50,000 comentarios.\n• La persona 2 trabajó 200 minutos y revisó 1,325 comentarios cada 5 minutos.\n• La persona 3 trabajó durante 120 minutos, a una tasa representada por c = 331t, donde c es el número de comentarios revisados y t es el tiempo en minutos.\n• La persona 4 trabajó durante 150 minutos, a una tasa representada por t = (3/800)c.\n1. Ordena las personas de mayor a menor, en términos del número total de comentarios revisados.\n2. Ordena las personas de mayor a menor, en términos de qué tan rápido revisaron los comentarios.\n\n¿Estás listo para más?\n1. Escribe ecuaciones para cada aspirante al empleo que te permitan decidir fácilmente quién está trabajando más rápido.\n2. Haz una tabla que te permita comparar con facilidad cuántos comentarios puede revisar cada aspirante al trabajo."
+        }
+      ],
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/2/9/index.html",
+      "author": "Illustrative Mathematics; Open Up Resources (traducción al español)",
+      "license": "CC BY 4.0",
+      "modified": true
+    }
+  ]
+}
