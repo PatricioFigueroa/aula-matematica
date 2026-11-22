@@ -4,6 +4,8 @@ Buscador de actividades publicadas para preparar clases de 7° básico. Escribe 
 
 Prueba con «Busco dos tablas de tiempos por vuelta para distinguir una relación proporcional». La actividad *Vueltas a la pista* permite comparar los tiempos de dos corredores.
 
+![Ficha imprimible de Vueltas a la pista](docs/ficha.png)
+
 ## Ejecutar
 
 Requisitos: Python 3.12, Node.js 24 y, para consultas libres, una clave de Groq. La descarga inicial del tokenizador y del modelo ONNX se realiza al generar el índice.
@@ -38,6 +40,8 @@ npm --prefix frontend test
 ```
 
 Las pruebas de integración usan respuestas controladas. La evaluación con Groq se ejecuta contra la API con `EVALUATION_ENABLED=1`, tal como indica [la guía de evaluación](eval/README.md). Genera métricas y ejemplos fallidos para comparar la recuperación directa con el grafo. Los resultados dependen del corpus y el modelo ejecutados.
+
+**Referencia local de recuperación.** Chroma devolvió una actividad aceptada entre las tres primeras en 23 de 24 consultas con respuesta esperada, incluidas 12 de 12 del conjunto reservado. Esta medición cubre solo la recuperación directa. La comparación con Groq requiere una corrida con una clave habilitada.
 
 ## Desplegar el piloto
 
