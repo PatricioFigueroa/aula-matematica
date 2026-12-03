@@ -30,6 +30,25 @@ Abre [http://127.0.0.1:8000](http://127.0.0.1:8000). El catálogo y la impresió
 3. **Selección.** Groq propone un identificador y una cita literal. El backend comprueba que pertenecen a una actividad recuperada. Si falla, se permite una segunda recuperación. Título, enunciado, tablas, OA y fuente se leen del catálogo canónico.
 4. **Presentación.** React y TypeScript muestran el resultado y su evidencia. `GET /actividades` y `GET /actividades/{id}` permiten explorar e imprimir cuando se agota la cuota. Los registros del servidor incluyen ruta, duración y número de llamadas sin almacenar la consulta.
 
+### Ejemplo de `POST /buscar`
+
+```sh
+curl -X POST http://127.0.0.1:8000/buscar -H "Content-Type: application/json"   -d '{"query": "Busco dos tablas de tiempos por vuelta para distinguir una relación proporcional"}'
+```
+
+```json
+{
+  "status": "found",
+  "message": "Encontramos una actividad para tu búsqueda.",
+  "activity_id": "im7-u2-l7-a3",
+  "evidence": "El entrenador registró sus tiempos al final de las vueltas 2, 4, 6 y 8.",
+  "candidate_ids": ["im7-u2-l7-a3"],
+  "model_calls": 2
+}
+```
+
+`representation` es opcional (`tablas`, `graficos`, `ecuaciones`, `otra`). `status` puede ser `found`, `clarify`, `no_evidence` o `degraded`. Salvo en `found`, `activity_id` y `evidence` llegan en `null`.
+
 ## Pruebas y evaluación
 
 ```powershell

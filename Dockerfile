@@ -16,4 +16,5 @@ COPY data/ data/
 RUN python -m app.index
 COPY --from=web /src/frontend/dist/ frontend/dist/
 EXPOSE 8000
-CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
+# shortcut: '*' confía en X-Forwarded-For; si Render no reescribe ese encabezado, un cliente puede falsear su IP y evadir el límite. Fijar la red del proxy si eso importa.
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]
