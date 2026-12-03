@@ -59,3 +59,7 @@ Referencia de planes consultada el 22 de noviembre de 2026.
 Las fichas adaptan *IM 6–8 Math* de Open Up Resources e Illustrative Mathematics, con sus traducciones atribuidas por actividad bajo CC BY 4.0. La relación con MA07 OA 08 es una revisión del proyecto. Cada ficha enlaza al material y a su licencia. [Unidad original](https://im.kendallhunt.com/MS_ES/students/2/2/index.html) · [OA de Mineduc](https://www.curriculumnacional.cl/curriculum/7o-basico-2o-medio/matematica/7-basico/ma07-oa-08) · [Cobertura revisada](data/revision.md)
 
 El proyecto grupal ChileAtiende fue el antecedente del uso de recuperación semántica, fuentes y enrutamiento con LangGraph. Aula Matemática implementa un corpus, un grafo de validación, una interfaz y una evaluación propios para el flujo docente.
+
+## Licencia
+
+El código está bajo licencia [MIT](LICENSE). Las fichas de `data/` conservan la licencia CC BY 4.0 de su fuente original, indicada en cada actividad.
